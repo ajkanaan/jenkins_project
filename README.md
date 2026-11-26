@@ -63,8 +63,10 @@ needed. Run it again with `python3.13 "$JENKINS_HOME/deployments/jenkins_project
 Jenkins archives test, coverage, lint, installation, and security reports before
 `cleanWs()` removes the workspace and virtual environment. JUnit results appear
 on the build page; HTML coverage is downloadable as build artifacts. The console
-log is retained by Jenkins. A brief submission report and copied genuine build
-evidence accompany the submission package.
+log is retained by Jenkins. The Moodle submission contains the repository URL
+text file, the personalized Jenkinsfile, and a brief report with actual build
+output excerpts. Full logs and generated reports are retained locally and in
+Jenkins rather than committed to this repository.
 
 ## Official references
 
